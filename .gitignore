@@ -1,1 +1,131 @@
 .idea
+
+# PYTHON
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Ruff and other caches
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+
+
+# ENVIRONMENT VARIABLES AND SECRETS
+
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+
+# NODE AND FRONTEND
+
+node_modules/
+frontend/node_modules/
+
+frontend/dist/
+frontend/build/
+
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+
+# SCIENTIFIC DATA
+
+# Original source data
+/data/raw/**
+
+# Intermediate processed data
+/data/interim/**
+
+# Final processed datasets
+/data/processed/**
+
+# Preserve directory placeholders
+!/data/raw/.gitkeep
+!/data/interim/.gitkeep
+!/data/processed/.gitkeep
+
+# Temporary scientific files
+*.nc
+*.nc4
+*.h5
+*.hdf5
+*.grib
+*.grb
+*.zarr/
+
+
+# MACHINE LEARNING ARTIFACTS
+
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+
+# Training outputs
+ml/outputs/
+ml/checkpoints/
+ml/runs/
+
+# Experiment tracking
+ml/mlruns/
+
+
+# JUPYTER NOTEBOOKS
+
+.ipynb_checkpoints/
+
+
+# LOGS AND TEMPORARY FILES
+
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+
+# EDITORS AND OPERATING SYSTEM
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# GENERATED REPORTS AND EXPORTS
+
+reports/generated/
+exports/
